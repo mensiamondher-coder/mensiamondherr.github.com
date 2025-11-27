@@ -1,0 +1,64 @@
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Add New Patient</title>
+</head>
+<body>
+<h1>Add a New Patient</h1>
+<nav>
+<a href="index.html">Home</a> |
+<a href="check.php">Check Database</a>
+</nav>
+
+
+<form method="POST" action="process.php">
+<table class="container">
+	<tr>
+		<td>
+			<label>Patient Name: </label>
+		</td>
+		<td>
+			<input type="text" name="name" required />
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<label>Age: </label>
+		</td>
+		<td>
+			<input type="number" name="age" required />
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<label>Disease: </label>
+		</td>
+		<td>
+			<input type="text" name="disease" required />
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<label>administration date: </label>
+		</td>
+		<td>
+			<input type="date" name="date" required><br />
+		</td>
+	</tr>
+	<tr>
+<td colspan="2">
+<center>
+		<button type="submit">Add Patient</button>
+		<button type="reset">cancel addition</button>
+</center>
+</td>
+
+	</tr>
+</table>
+
+	
+</form>
+</body>
+</html>
